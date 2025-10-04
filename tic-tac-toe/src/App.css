@@ -1,0 +1,84 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Center everything */
+body {
+  background-color: #f2f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Game layout */
+.game {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+/* Board and squares */
+.board-row {
+  display: flex;
+}
+
+.square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: aqua;
+  background: #ffffff;
+  border: 2px solid #4b5563;
+  border-radius: 10px;
+  font-size: 2rem;
+  font-weight: bold;
+  height: 80px;
+  width: 80px;
+  margin: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.square:hover {
+  background-color: #e0e7ff;
+  transform: scale(1.05);
+}
+
+
+/* Status text */
+.status {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Info (move history) */
+.game-info {
+  font-size: 1rem;
+  color: #374151;
+}
+
+.game-info ol {
+  list-style: none;
+}
+
+.game-info button {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 5px 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.game-info button:hover {
+  background-color: #4f46e5;
+}
